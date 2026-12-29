@@ -11,3 +11,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verify framework doc references
         run: bash 0xcc/scripts/check_refs.sh
+      - name: Verify file names check out on Windows, macOS and Linux
+        run: bash 0xcc/scripts/check_portable_names.sh
